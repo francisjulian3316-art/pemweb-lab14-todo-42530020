@@ -64,3 +64,4 @@ input.is-invalid { border-color: #ef4444; }
 .toast { position: fixed; bottom: 20px; right: 20px; background: #10b981; color: #064e3b; padding: 10px 16px; border-radius: 8px; font-weight: 700; font-size: 13px; box-shadow: 0 10px 25px rgba(0,0,0,0.4); z-index: 200; }
 .toast.error { background: #ef4444; color: #ffffff; }
 .hidden { display: none !important; }
+.task-item.is-overdue { border-color: #ef4444; background: #2a1620; }

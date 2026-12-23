@@ -162,7 +162,13 @@ const renderTasks = (tasks) => {
     if (task.due_date) {
       meta.appendChild(createEl('span', 'pill', `Tenggat: ${task.due_date}`));
     }
+    const now = new Date();
+    const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
 
+    if (!isDone && task.due_date && task.due_date < today) {
+      meta.appendChild(createEl('span', 'pill pill-high', 'Terlambat'));
+      li.classList.add('is-overdue');
+    }
     info.append(titleEl, meta);
     left.append(checkbox, info);
 
