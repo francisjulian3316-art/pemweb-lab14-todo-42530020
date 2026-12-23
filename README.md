@@ -1,25 +1,22 @@
 # TaskFlow - Full-Stack Todo List
 
-Praktikum Pemrograman Web Pertemuan 14 (NIM 42530020).
-Teknologi: Node.js, Express, MySQL, Vanilla JavaScript (Fetch API).
+Praktikum Pemrograman Web Pertemuan 14 - Julian Bernardi Francis (42530020).
+Teknologi: Node.js, Express, MySQL, JavaScript (Fetch API).
 
 ## Instalasi
-1. `npm install`
-2. Jalankan `database.sql` di phpMyAdmin.
-3. Salin `.env.example` menjadi `.env`, lalu sesuaikan kredensial MySQL.
-4. `npm run dev`, lalu buka http://localhost:3000
+1. npm install
+2. Jalankan database.sql di phpMyAdmin.
+3. Salin .env.example menjadi .env, sesuaikan kredensial MySQL.
+4. npm run dev, lalu buka http://localhost:3000
 
 ## Kontrak API
-
-| Method | Endpoint | Status | Keterangan |
-|---|---|---|---|
-| GET | /api/tasks?q=&status=all\|active\|done | 200, 500 | Daftar tugas dan ringkasan |
-| GET | /api/tasks/:id | 200, 400, 404, 500 | Detail satu tugas |
-| POST | /api/tasks | 201, 400, 500 | Tambah tugas |
-| PUT | /api/tasks/:id | 200, 400, 404, 500 | Ubah isi atau status |
-| DELETE | /api/tasks/:id | 200, 400, 404, 500 | Hapus tugas |
-
-Format respons: `{ sukses, pesan, data }`
+| Method | Endpoint | Status |
+|---|---|---|
+| GET | /api/tasks?q=&status= | 200, 500 |
+| GET | /api/tasks/:id | 200, 400, 404, 500 |
+| POST | /api/tasks | 201, 400, 500 |
+| PUT | /api/tasks/:id | 200, 400, 404, 500 |
+| DELETE | /api/tasks/:id | 200, 400, 404, 500 |
 
 ## Lab Challenge
-Penanda tenggat waktu: tugas yang belum selesai dan sudah lewat tenggat diberi label "Terlambat".
+Tugas yang belum selesai dan lewat tenggat diberi label "Terlambat".
